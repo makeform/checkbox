@@ -1,5 +1,10 @@
 # Change Logs
 
+## v3.1.3
+
+ - move `@plotdb/srcbuild` to devDependencies
+
+
 ## v3.1.2
 
  - upgrade dependencies
