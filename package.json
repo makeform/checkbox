@@ -1,15 +1,13 @@
 {
   "name": "@makeform/checkbox",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "description": "",
   "scripts": {},
   "keywords": [],
   "author": "zbryikt",
   "license": "MIT",
-  "dependencies": {
-    "@plotdb/srcbuild": "^0.0.71"
-  },
   "devDependencies": {
+    "@plotdb/srcbuild": "^0.0.71",
     "fedep": "^1.7.6"
   }
 }
